@@ -13,3 +13,4 @@ font-feature = -dlig
 font-family = "UDEV Gothic 35NFLG"
 font-size = 13
 adjust-cell-height = 20%
+font-thicken = true
