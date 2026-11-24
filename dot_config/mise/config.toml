@@ -12,6 +12,7 @@ terraform = ["1.17"]
 
 # Cargo Plugins
 "cargo:mergiraf" = "latest"
+"github:microsoft/apm" = "0.31.0"
 
 [settings]
 legacy_version_file_disable_tools = ["terraform"]
