@@ -81,6 +81,11 @@ return {
           function() require("utils.herdr").send_line_to_agent() end,
           desc = "Send file path + current line to herdr agent",
         },
+        -- rex: send the current file path to the unique horizontal neighbor
+        ["<Leader>rf"] = {
+          function() require("utils.rex").send_file_to_agent() end,
+          desc = "Send file path to rex neighbor",
+        },
 
         -- tables with just a `desc` key will be registered with which-key if it's installed
         -- this is useful for naming menus
