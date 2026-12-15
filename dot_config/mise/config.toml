@@ -21,3 +21,6 @@ experimental = true
 [tasks.install_tools]
 description = "Install tools specified in the configuration file."
 run = "pip install headroom-ai[all]"
+
+[tasks.setup]
+run = "npx skills add painhardcore/pstack --skill '*' -a opencode"
